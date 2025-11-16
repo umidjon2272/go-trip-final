@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Quicksand:wght@300..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Quicksand:wght@300..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+body {
+    background-color: #FFFFFF;
+}
+
+.nav {
+    padding: 37px 0;
+    background-color: #3E8989;
+}
+
+.nav__box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__list {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav__list-link {
+    color: #FFFFFF;
+    font-family: "Rubik";
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    padding-bottom: 5px;
+}
+
+.nav__list-link:hover {
+    border-bottom: solid 3px #FFFFFF;
+    width: 100%;
+
+}
+
+.header__wrap {
+    background: url(./images/gotrip.png) no-repeat center/cover;
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.btm {
+    width: 200px;
+    height: 50px;
+    border-radius: 30px;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    border: none;
+    color: #B4436C;
+}
+
+.btm:hover {
+    background-color: #B4436C;
+    color: #FFFFFF;
+}
+
+.title {
+    font-family: "Rubik";
+    font-weight: 600;
+    font-size: 80px;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+
+.text {
+    font-family: "Rubik";
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 100%;
+    color: #FFFFFF;
+    margin-top: 20px;
+    margin-bottom: 50px;
+
+}
+
+
+
+
+
+.section-wrap {
+    display: flex;
+    gap: 20px;
+
+}
+
+.section-img {
+    width: 545px;
+}
+
+.section-title {
+    margin-bottom: 50px;
+    margin-top: 80px;
+    font-family: Inter;
+    font-weight: 600px;
+    font-size: 40px;
+    color: #3E8989;
+    text-align: center;
+
+}
+
+.section__text {
+    font-family: "Rubik";
+    font-weight: 400px;
+    font-size: 18px;
+    line-height: 100%;
+    color: #000000;
+    width: 545px;
+    margin-top: 9px;
+}
+
+.textt {
+    margin-bottom: 20px;
+
+}
+
+.section__box {
+    display: flex;
+    gap: 20px;
+}
+
+.section__box :hover {
+    color: #B4436C;
+}
+
+.card {
+    font-family: "Inter";
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    text-align: center;
+
+}
+
+.section-contacts {
+    margin-bottom: 50px;
+    margin-top: 80px;
+    font-family: Inter;
+    font-weight: 600px;
+    font-size: 40px;
+    color: #3E8989;
+
+}
+
+.contact__text {
+    font-family: "Rubik";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    color: #000000;
+    gap: 50px;
+    width: 555px;
+}
+
+.contact-text {
+    display: flex;
+    justify-content: space-between;
+    width: 1111px;
+}
+
+.contact__num-gml__box {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    font-family: "Rubik";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.footer {
+    background-color: #3E8989;
+    width: 100%;
+    margin-top: 104px;
+    height: 150px;
+}
+
+.footer-text {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.footer__text {
+    font-family: "Rubik";
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+
+.footer__about {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+}
+
+.footer-about-text {
+    font-family: "Rubik";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+.footer__box{
+    height: 150px;
+    row-gap: 59px ;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
